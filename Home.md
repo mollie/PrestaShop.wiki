@@ -24,13 +24,16 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [Giropay](Giropay)
 - [Bancontact](Bancontact)
 - [iDEAL](IDEAL)
-- [SOFORT Banking](SOFORTBanking)
+- [SOFORT Banking](SOFORT-Banking)
 - [PayPal](PayPal)
 - [Carter Bancaires](CarterBancaires)
 
 ## REFUNDS
-- [Full Refunds](FullRefunds)
+- [Full Refunds](Full-Refunds)
 - [Partial Refunds](PartialRefunds)
+
+## Vouchers
+- [Vouchers](Vouchers)
 
 ## HELP
 - [Help](Troubleshooting)
