@@ -1,4 +1,3 @@
-test
 # PrestaShop Vouchers
 ## How to enable voucher payment method within Mollie plugin
 

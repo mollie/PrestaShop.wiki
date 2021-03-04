@@ -20,13 +20,13 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [Bank Transfer](https://github.com/mollie/PrestaShop/wiki/Bank-Transfer)
 - [EPS](EPS)
 - [ING Home'Pay](INGHomePay)
-- [KBC/CBC Payment button](KBC)
+- [KBC/CBC](KBC-CBC)
 - [Giropay](Giropay)
 - [Bancontact](Bancontact)
 - [iDEAL](IDEAL)
 - [SOFORT Banking](SOFORT-Banking)
 - [PayPal](PayPal)
-- [Carter Bancaires](CarterBancaires)
+- [Carter Bancaires](Carter-Bancaires)
 
 ## REFUNDS
 - [Full Refunds](Full-Refunds)
