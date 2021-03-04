@@ -12,7 +12,7 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [Mails](Mails)
 
 ## PAYMENT METHODS
-- [Credit Card](Credit Card)
+- [Credit Card](https://github.com/mollie/PrestaShop/wiki/Credit-Card)
 - [Klarna](Klarna)
 - [Apple Pay](ApplePay)
 
