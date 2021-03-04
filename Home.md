@@ -19,6 +19,7 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 # Other available payment methods in the checkout:
 - [Bank Transfer](https://github.com/mollie/PrestaShop/wiki/Bank-Transfer)
 - [EPS](EPS)
+<<<<<<< HEAD
 - [ING Home'Pay](INGHomePay)
 - [KBC/CBC](KBC-CBC)
 - [Giropay](Giropay)
