@@ -15,6 +15,7 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [Credit Card](https://github.com/mollie/PrestaShop/wiki/Credit-Card)
 - [Klarna](Klarna)
 - [Apple Pay](ApplePay)
+- [Vouchers](Vouchers)
 
 # Other available payment methods in the checkout:
 - [Bank Transfer](https://github.com/mollie/PrestaShop/wiki/Bank-Transfer)
@@ -30,9 +31,6 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 ## REFUNDS
 - [Full Refunds](Full-Refunds)
 - [Partial Refunds](PartialRefunds)
-
-## Vouchers
-- [Vouchers](Vouchers)
 
 ## HELP
 - [Help](Troubleshooting)
