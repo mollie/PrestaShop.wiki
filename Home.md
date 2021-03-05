@@ -33,5 +33,5 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [Partial Refunds](PartialRefunds)
 
 ## HELP
-- [Help](Troubleshooting)
+- [Troubleshooting](Troubleshooting)
 - Known issues
