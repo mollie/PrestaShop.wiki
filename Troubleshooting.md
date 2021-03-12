@@ -2,6 +2,7 @@
 
 Here you can find a list of different problems along with possible solutions. Let us know if anything is missing!
 
+
 #### Payment Methods
 ##### Payment method not existing in Front office
 If one or all payment methods do not exist in Prestashop, please verify the following:
@@ -15,13 +16,19 @@ If you want to use this feature for all payments and not only for Klarna, you mi
 ##### Order is refunded but stays "paid"
 With one of the recent changes in Mollie, the process of a refund takes a bit. So if you start a refund, it's not automatically refunded and thus appears as "paid" in Prestashop. Once the refund is complete, it will be automatically updated in Prestashop orders using webhook notifications. You can open the transaction in the Mollie dashboard to see if a refund is in process.
 
+
+
 ##### Payment method does not appear in front office
 
 If you have selected a specific payment method in the back office, and it’s not appearing in the front office, make sure to go to your back office -> Payment -> Preferences -> Country restrictions, in there check if Mollie isn’t restricted to any country from the given list.
 
+
+
 #### Github
 
 If you’re having any issues with the module’s configuration, settings, or anything else Mollie related, be sure to checkout our Github community’s open/closed issues, as often times the issue can be already answered or solved in a previously raised ticket, you can check them out [here](https://github.com/mollie/PrestaShop/issues).
+
+
 
 #### Module is not installing
 
