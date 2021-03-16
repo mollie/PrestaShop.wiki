@@ -1,13 +1,5 @@
 ### **Known issues:**
 
-**Order is created before successful payment**
-> 
-**PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”**
-> 
-**One page checkout modules not working with Apple Pay**
-> 
-**General refactoring from 3.5.5. to 4.0.X**
-
 
 
 ***
