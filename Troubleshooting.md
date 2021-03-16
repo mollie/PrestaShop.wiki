@@ -11,6 +11,9 @@ Here you can find a list of different problems along with possible solutions. Le
 If one or all payment methods do not exist in Prestashop, please verify the following:
 + Is your payment method unlocked and enabled in the Mollie Dashboard?
 + Try to set either the LIVE Api Key + Test Mode ON, or the TEST Api Key + Test Mode OFF in the module configuration and reinstall the module. This should automatically fetch available payment methods from your Mollie account and create them in Prestashop.
+
+***
+
 #### Order cannot be marked as "shipped"
 ##### Order is paid as a single payment (not an order) at Mollie
 This error means that the Prestashop order has been made using the "Payments API" and not the "Order API". That means there is only an existing transaction but no order in Mollie. Mollie transactions cannot be marked as "shipped". This is no bug, it's indeed as expected. Only orders in Mollie have this feature.
