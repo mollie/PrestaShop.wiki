@@ -35,7 +35,9 @@ Mail::Send(intval($order->id_lang), 'order_conf', 'Order confirmation', $data, $
 
 One page checkout modules usually do not work because one page checkout has its custom controller. We check for specific controllers where we add css and js. To make it work you would need to add a custom check for this module. You can do it by adding:
 
+
 instanceOf check in hookActionFrontControllerSetMedia function at mollie.php class.
+
 
 Depending on the checkout module that you are using this should allow you to enable one page checkout to work with apple pay.
 
