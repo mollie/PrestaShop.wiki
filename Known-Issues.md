@@ -18,16 +18,16 @@ General refactoring from 3.5.5. to 4.0.X
 
 The order creation before payment is the intended behavior. This is because: 
 
-It's prestashop default and suggested process for order creation
+* It's prestashop default and suggested process for order creation
 
 
-It prevents overselling - if there is 1 product left and 2 people buy it at the same time, it may result in lack of inventory 
+* It prevents overselling - if there is 1 product left and 2 people buy it at the same time, it may result in lack of inventory 
 
 
-PrestaShop order reference is required to be sent to Mollie API 
+* PrestaShop order reference is required to be sent to Mollie API 
 
 
-Capturing the order reference behavior payment allows merchants to capture missed conversions with second chance email functionality
+* Capturing the order reference behavior payment allows merchants to capture missed conversions with second chance email functionality
 
 
 **PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”**
