@@ -35,6 +35,8 @@ to disable order_conf email for PS 1.6 you need to change PS core. classes/Payme
 Mail::Send(intval($order->id_lang), 'order_conf', 'Order confirmation', $data, $customer->email, $customer->firstname.' '.$customer->lastname, NULL, NULL, $fileAttachment)
 
 
+***
+
 **One page checkout modules not working with Apple Pay**
 
 One page checkout modules usually do not work because one page checkout has its custom controller. We check for specific controllers where we add css and js. To make it work you would need to add a custom check for this module. You can do it by adding:
@@ -45,6 +47,8 @@ instanceOf check in hookActionFrontControllerSetMedia function at mollie.php cla
 
 Depending on the checkout module that you are using this should allow you to enable one page checkout to work with apple pay.
 
+
+***
 
 **General refactoring from 3.5.5. to 4.0.X**
 
