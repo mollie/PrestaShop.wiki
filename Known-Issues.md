@@ -22,6 +22,8 @@ The order creation before payment is the intended behavior. This is because:
 * Capturing the order reference behavior payment allows merchants to capture missed conversions with second chance email functionality
 
 
+***
+
 **PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”**
 
 This setting is available in the Mollie module for 1.7 under Advanced Settings. It is not available in 1.6 due to restrictions in 1.6. 
