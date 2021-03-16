@@ -5,7 +5,7 @@ Known issues:
 ### One page checkout modules not working with Apple Pay
 ### General refactoring from 3.5.5. to 4.0.X
 
---
+
 
 ## Order is created before successful payment
 
