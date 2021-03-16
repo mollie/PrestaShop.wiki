@@ -12,22 +12,33 @@ If one or all payment methods do not exist in Prestashop, please verify the foll
 + Is your payment method unlocked and enabled in the Mollie Dashboard?
 + Try to set either the LIVE Api Key + Test Mode ON, or the TEST Api Key + Test Mode OFF in the module configuration and reinstall the module. This should automatically fetch available payment methods from your Mollie account and create them in Prestashop.
 
+
 ***
+
 
 #### Order cannot be marked as "shipped"
 ##### Order is paid as a single payment (not an order) at Mollie
 This error means that the Prestashop order has been made using the "Payments API" and not the "Order API". That means there is only an existing transaction but no order in Mollie. Mollie transactions cannot be marked as "shipped". This is no bug, it's indeed as expected. Only orders in Mollie have this feature.
 There should be no need to mark this order as "shipped".
 If you want to use this feature for all payments and not only for Klarna, you might want to enable creating orders for ALL payment methods besides Klarna.
+
+
+***
+
+
 ##### Order is refunded but stays "paid"
 With one of the recent changes in Mollie, the process of a refund takes a bit. So if you start a refund, it's not automatically refunded and thus appears as "paid" in Prestashop. Once the refund is complete, it will be automatically updated in Prestashop orders using webhook notifications. You can open the transaction in the Mollie dashboard to see if a refund is in process.
 
+
+***
 
 
 ##### Payment method does not appear in front office
 
 If you have selected a specific payment method in the back office, and it’s not appearing in the front office, make sure to go to your back office -> Payment -> Preferences -> Country restrictions, in there check if Mollie isn’t restricted to any country from the given list.
 
+
+***
 
 
 #### Github
