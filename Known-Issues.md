@@ -33,6 +33,8 @@ Capturing the order reference behavior payment allows merchants to capture misse
 This setting is available in the Mollie module for 1.7 under Advanced Settings. It is not available in 1.6 due to restrictions in 1.6. 
 
 The current workaround: 
+
+
 to disable order_conf email for PS 1.6 you need to change PS core. classes/PaymentModule.php. you should comment out line 271:
 Mail::Send(intval($order->id_lang), 'order_conf', 'Order confirmation', $data, $customer->email, $customer->firstname.' '.$customer->lastname, NULL, NULL, $fileAttachment)
 
