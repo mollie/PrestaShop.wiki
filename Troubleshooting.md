@@ -6,14 +6,6 @@ Here you can find a list of different problems along with possible solutions. Le
 ***
 
 
-#### Payment Methods
-##### Payment method not existing in Front office
-If one or all payment methods do not exist in Prestashop, please verify the following:
-+ Is your payment method unlocked and enabled in the Mollie Dashboard?
-+ Try to set either the LIVE Api Key + Test Mode ON, or the TEST Api Key + Test Mode OFF in the module configuration and reinstall the module. This should automatically fetch available payment methods from your Mollie account and create them in Prestashop.
-
-
-***
 
 
 #### Order cannot be marked as "shipped"
@@ -35,7 +27,11 @@ With one of the recent changes in Mollie, the process of a refund takes a bit. S
 
 ##### Payment method does not appear in front office
 
-If you have selected a specific payment method in the back office, and it’s not appearing in the front office, make sure to go to your back office -> Payment -> Preferences -> Country restrictions, in there check if Mollie isn’t restricted to any country from the given list.
+If one or all payment methods do not exist in Prestashop, please verify the following:
++ Is your payment method unlocked and enabled in the Mollie Dashboard?
++ Try to set either the LIVE Api Key + Test Mode ON, or the TEST Api Key + Test Mode OFF in the module configuration and reinstall the module. This should automatically fetch available payment methods from your Mollie account and create them in Prestashop.
+
+Also if you have selected a specific payment method in the back office, and it’s not appearing in the front office, make sure to go to your back office -> Payment -> Preferences -> Country restrictions, in there check if Mollie isn’t restricted to any country from the given list.
 
 
 ***
