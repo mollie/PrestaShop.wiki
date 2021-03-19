@@ -2,7 +2,11 @@
 
 Here you can find a list of different problems along with possible solutions. Let us know if anything is missing!
 
-
+  + Order cannot be marked as "shipped"
+  + Order is refunded but stays "paid"
+  + Payment method does not appear in front office
+  + Github
+  + Module is not installing
 ***
 
 
