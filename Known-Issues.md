@@ -2,10 +2,10 @@
 
 
   + Known issues
-  + Order is created before successful payment
-  + PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”
-  + One page checkout modules not working with Apple Pay
-  + General refactoring from 3.5.5. to 4.0.X
+  + [Order is created before successful payment](#Order-is-created-before-successful-payment)
+  + [PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”](#PrestaShop-1.6-Not-able-to-send-order-confirmation-email-when-“Order-is-Paid”)
+  + [One page checkout modules not working with Apple Pay](#One-page-checkout-modules-not-working-with-Apple-Pay)
+  + [General refactoring from 3.5.5. to 4.0.X](#General-refactoring-from-3.5.5.-to-4.0.X)
  
 
 
@@ -13,7 +13,7 @@
 
 
 
-**Order is created before successful payment**
+#### Order is created before successful payment
 
 The order creation before payment is the intended behavior. This is because: 
 
@@ -31,7 +31,7 @@ The order creation before payment is the intended behavior. This is because:
 
 ***
 
-**PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”**
+#### PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”
 
 This setting is available in the Mollie module for 1.7 under Advanced Settings. It is not available in 1.6 due to restrictions in 1.6. 
 
@@ -44,7 +44,7 @@ Mail::Send(intval($order->id_lang), 'order_conf', 'Order confirmation', $data, $
 
 ***
 
-**One page checkout modules not working with Apple Pay**
+#### One page checkout modules not working with Apple Pay
 
 One page checkout modules usually do not work because one page checkout has its custom controller. We check for specific controllers where we add css and js. To make it work you would need to add a custom check for this module. You can do it by adding:
 
@@ -57,7 +57,7 @@ Depending on the checkout module that you are using this should allow you to ena
 
 ***
 
-**General refactoring from 3.5.5. to 4.0.X**
+#### General refactoring from 3.5.5. to 4.0.X
 
 What was done when mollie module was refactored from 3.5.5 to 4.0.x:
 
