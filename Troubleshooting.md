@@ -4,7 +4,7 @@ Here you can find a list of different problems along with possible solutions. Le
 
   + [Order cannot be marked as "shipped"](#order-cannot-be-marked-as-shipped)
   + [Order is refunded but stays "paid"](#order-is-refunded-but-stays-paid)
-  + Payment method does not appear in front office
+  + [Payment method does not appear in front office](#payment-method-does-not-appear-in-front-office)
   + Github
   + Module is not installing
 ***
