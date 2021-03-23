@@ -61,40 +61,40 @@ Depending on the checkout module that you are using this should allow you to ena
 
 What was done when mollie module was refactored from 3.5.5 to 4.0.x:
 
-* Fixed double order status bug - Now Order is created before payment
+1. Fixed double order status bug - Now Order is created before payment
 
 
-* Fixed Payment Accepted email bug
+2. Fixed Payment Accepted email bug
 
 
-* Fixed PHP bug where sometimes the total price is incorrect
+3. Fixed PHP bug where sometimes the total price is incorrect
 
 
-* New UI - Created new payment methods form in General settings
+4. New UI - Created new payment methods form in General settings
 
 
-* New Order payment Fee
+5. New Order payment Fee
 
 
-* Added payment Fee to PDF Invoice if param is added
+6. Added payment Fee to PDF Invoice if param is added
 
 
-* Now fully compatible only from PrestaShop 1.6.1.x PHP 5.6
+7. Now fully compatible only from PrestaShop 1.6.1.x PHP 5.6
 
 
-* Refactored shipment settings from React to jQuery and PHP
+8. Refactored shipment settings from React to jQuery and PHP
 
 
-* Removed override validation
+9. Removed override validation
 
 
-* Fixed order status bug when order status is not changed to a specific status that is selected in Back-office
+10. Fixed order status bug when order status is not changed to a specific status that is selected in Back-office
 
 
-* Fixed email receiving bugs
+11. Fixed email receiving bugs
 
 
-* Prestashop 1.6 error fixes and small changes
+12. Prestashop 1.6 error fixes and small changes
 
 
-* Fixed bugs in One Page checkout and other Prestashop 1.6 bugs
+13. Fixed bugs in One Page checkout and other Prestashop 1.6 bugs
