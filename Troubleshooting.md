@@ -6,7 +6,7 @@ Here you can find a list of different problems along with possible solutions. Le
   + [Order is refunded but stays "paid"](#order-is-refunded-but-stays-paid)
   + [Payment method does not appear in front office](#payment-method-does-not-appear-in-front-office)
   + [Github](#github)
-  + Module is not installing
+  + [Module is not installing](#module-is-not-installing)
 ***
 
 
