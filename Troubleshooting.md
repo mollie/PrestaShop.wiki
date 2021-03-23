@@ -38,7 +38,7 @@ If one or all payment methods do not exist in Prestashop, please verify the foll
 Also if you have selected a specific payment method in the back office, and it’s not appearing in the front office, make sure to go to your back office -> Payment -> Preferences -> Country restrictions, in there check if Mollie isn’t restricted to any country from the given list.
 
 
-For Apple pay, be sure that you are using Safari or a device that is compatible with Apple pay, you can check if it's compatible or not via this site here - [Apple pay demo](https://applepaydemo.apple.com/)
+For Apple Pay, be sure that you are using Safari or a device that is compatible with Apple pay, you can check if it's compatible or not via this site here - [Apple Pay demo](https://applepaydemo.apple.com/)
 
 ***
 
