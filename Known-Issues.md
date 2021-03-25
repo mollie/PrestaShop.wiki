@@ -63,12 +63,24 @@ Depending on the checkout module that you are using this should allow you to ena
 If you are receiving the error that the locale is invalid when trying to make a payment with Mollie, make sure in the back office, that in the back office the restrictions are updated, for example if your shop is running Netherlands (Dutch) language make sure to go to International -> Localization -> Languages in there you will see the tab “Language code”.
 
 
+![locale1](photos/locale1.png)
 
 
-Make sure that in there both of the languages codes exist, so if you have your language set as “nl” ir shouldn’t be just “nl”, but rather “nl-nl”.
+
+Make sure that in there both of the languages codes exist, so if you have your language set as “nl” ir shouldn’t be just “nl” rather “nl-nl”
+If you are running in to the error most likely this section will look something like this:
 
 
-This applies to all the languages, not only Netherlands (Dutch).
+![locale2](photos/locale2.png)
+
+
+Press on it and change it to this (applies to all languages, be aware that the code will be different):
+
+
+![locale3](photos/locale3.png)
+
+
+Save it, and the issue should resolve. This applies to all the languages, not only Netherlands (Dutch).
 
 
 ![photos/locale2](photos/locale2)
