@@ -116,3 +116,5 @@ What was done when mollie module was refactored from 3.5.5 to 4.0.x:
 
 
 13. Fixed bugs in One Page checkout and other Prestashop 1.6 bugs
+
+![locale1](photos/locale1.png)
