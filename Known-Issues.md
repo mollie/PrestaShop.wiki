@@ -71,19 +71,19 @@ Make sure that in there both of the languages codes exist, so if you have your l
 If you are running in to the error most likely this section will look something like this:
 
 
-![locale2](photos/locale2.png)
+![locale3](photos/locale3.png)
+
 
 
 Press on it and change it to this (applies to all languages, be aware that the code will be different):
 
 
-![locale3](photos/locale3.png)
+![locale2](photos/locale2.png)
 
 
 Save it, and the issue should resolve. This applies to all the languages, not only Netherlands (Dutch).
 
 
-![photos/locale2](photos/locale2)
 
 ***
 
