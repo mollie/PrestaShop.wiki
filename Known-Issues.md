@@ -3,6 +3,7 @@
   + [Order is created before successful payment](#Order-is-created-before-successful-payment)
   + [PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”](#PrestaShop-1.6-Not-able-to-send-order-confirmation-email-when-“Order-is-Paid”)
   + [One page checkout modules not working with Apple Pay](#One-page-checkout-modules-not-working-with-Apple-Pay)
+  + [Locale is invalid](#Locale-is-invalid)
   + [General refactoring from 3.5.5. to 4.0.X](#General-refactoring-from-3.5.5.-to-4.0.X)
  
 
@@ -51,6 +52,23 @@ instanceOf check in hookActionFrontControllerSetMedia function at mollie.php cla
 
 
 Depending on the checkout module that you are using this should allow you to enable one page checkout to work with apple pay.
+
+
+
+***
+
+
+#### Locale is invalid
+
+If you are receiving the error that the locale is invalid when trying to make a payment with Mollie, make sure in the back office, that in the back office the restrictions are updated, for example if your shop is running Netherlands (Dutch) language make sure to go to International -> Localization -> Languages in there you will see the tab “Language code”.
+
+
+Make sure that in there both of the languages codes exist, so if you have your language set as “nl” ir shouldn’t be just “nl”, but rather “nl-nl”.
+
+
+This applies to all the languages, not only Netherlands (Dutch).
+
+
 
 
 ***
