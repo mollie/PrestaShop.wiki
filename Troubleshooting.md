@@ -7,6 +7,7 @@ Here you can find a list of different problems along with possible solutions. Le
   + [Payment method does not appear in front office](#payment-method-does-not-appear-in-front-office)
   + [Github](#github)
   + [Module is not installing](#module-is-not-installing)
+  + [Payment/order confirmation emails needs the subject needs to be translated to a different language](Payment/order-confirmation-emails-needs-the-subject-needs-to-be-translated-to-a-different-language)
 ***
 
 
@@ -56,3 +57,13 @@ If you’re having any issues with the module’s configuration, settings, or an
 If by any chance the module is throwing an error, and you are not able to install it, be sure to give it a one more time, and if that doesn’t help, uninstall the module, remove it from your Prestashop files completely, download the latest or needed version from [here](https://github.com/mollie/Prestashop/releases), and try to install the .zip file manually.
 
 More information can be found in the “README.md” file that comes with the module.
+
+
+***
+
+
+#### Payment/order confirmation emails needs the subject needs to be translated to a different language
+
+In case the payment/order confirmation is in a different language, you can easily adjust the subject by following:
+
+shop parameters->order settings->statuses-> select status and edit it-> change the name text for each language you want to translate it to.
