@@ -91,7 +91,7 @@ Save it, and the issue should resolve. This applies to all the languages, not on
 
 What was done when mollie module was refactored from 3.5.5 to 4.0.x:
 
-1. Fixed double order status bug - Now Order is created before payment
+1. Fixed double order status bug 
 
 
 2. Fixed Payment Accepted email bug
@@ -128,4 +128,8 @@ What was done when mollie module was refactored from 3.5.5 to 4.0.x:
 
 
 13. Fixed bugs in One Page checkout and other Prestashop 1.6 bugs
+
+
+14. Now Order is created before payment
+
 
