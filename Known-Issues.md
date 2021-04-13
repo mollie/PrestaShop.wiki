@@ -5,7 +5,7 @@
   + [One page checkout modules not working with Apple Pay](#One-page-checkout-modules-not-working-with-Apple-Pay)
   + [Locale is invalid](#Locale-is-invalid)
   + [PrestaShop segment doesn't work](#PrestaShop-segment-doesn't-work)
-  + [General refactoring from 3.5.5. to 4.0.X](#General-refactoring-from-3.5.5.-to-4.0.X)
+  + [General refactoring from 3.5.5. to 4.0.X](#general-refactoring-from-355-to-40x)
 
 
 
