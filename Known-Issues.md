@@ -1,7 +1,7 @@
 ### **Known issues**
 
   + [Order is created before successful payment](#Order-is-created-before-successful-payment)
-  + [PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”](#PrestaShop-1.6-Not-able-to-send-order-confirmation-email-when-“Order-is-Paid”)
+  + [PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”](#PrestaShop-1-.-6-Not-able-to-send-order-confirmation-email-when-“-Order-is-Paid”)
   + [One page checkout modules not working with Apple Pay](#One-page-checkout-modules-not-working-with-Apple-Pay)
   + [Locale is invalid](#Locale-is-invalid)
   + [PrestaShop segment doesn't work](#PrestaShop-segment-doesn't-work)
