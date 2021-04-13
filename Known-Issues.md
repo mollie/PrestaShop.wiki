@@ -4,8 +4,9 @@
   + [PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”](#PrestaShop-1.6-Not-able-to-send-order-confirmation-email-when-“Order-is-Paid”)
   + [One page checkout modules not working with Apple Pay](#One-page-checkout-modules-not-working-with-Apple-Pay)
   + [Locale is invalid](#Locale-is-invalid)
+  + [PrestaShop segment doesn't work](#PrestaShop-segment-doesn't-work)
   + [General refactoring from 3.5.5. to 4.0.X](#General-refactoring-from-3.5.5.-to-4.0.X)
- 
+
 
 
 ***
@@ -82,6 +83,25 @@ Press on it and change it to this (applies to all languages, be aware that the c
 
 
 Save it, and the issue should resolve. This applies to all the languages, not only Netherlands (Dutch).
+
+***
+
+#### PrestaShop segment doesn't work
+
+If you've ran in to an error that looks something like this: "mollie Segment::track() requires userId or anonymousId".
+
+
+Most likely Prestashop function did not found the shop domain.
+
+
+We give an eshop domain for the segment tracker that looks like: $this->context->shop->domain.
+Segment also tracks who installed the module and who updated - basically the statistics of Mollie usage.
+
+
+When this error appears, please raise an issue regarding this case inthe "issues" tab for our support team to investigate it, as this error could be a custom error for the shop.
+
+
+
 
 
 
