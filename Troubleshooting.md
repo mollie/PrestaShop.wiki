@@ -7,7 +7,7 @@ Here you can find a list of different problems along with possible solutions. Le
   + [Payment method does not appear in front office](#payment-method-does-not-appear-in-front-office)
   + [Github](#github)
   + [Module is not installing](#module-is-not-installing)
-  + [Payment/order confirmation emails needs the subject needs to be translated to a different language](Payment/order-confirmation-emails-needs-the-subject-needs-to-be-translated-to-a-different-language)
+  + [Payment/order confirmation emails needs the subject needs to be translated to a different language](#paymentorder-confirmation-emails-needs-the-subject-needs-to-be-translated-to-a-different-language)
 ***
 
 
