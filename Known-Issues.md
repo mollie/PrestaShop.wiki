@@ -110,7 +110,7 @@ If when installing the module and error comes up that says:
 "Error message:
 The module upload requires an extra refresh. Please upload the Mollie module ZIP file once again. If you still get this error message after attempting another upload, please contact Mollie support with this screenshot and they will guide through the next steps: info@mollie.com"
 
-Please try to re-install it 1 more time, this is done to prevent any missing database tables that needs to be created in case some of them are not created.
+Please try to re-upload it 1 more time, this is done because PHP 5.6 sees old files, new ones aren't being read, therefore a re-upload is needed to re-write some of the core files.
 
 
 
