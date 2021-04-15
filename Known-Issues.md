@@ -5,6 +5,7 @@
   + [One page checkout modules not working with Apple Pay](#One-page-checkout-modules-not-working-with-Apple-Pay)
   + [Locale is invalid](#Locale-is-invalid)
   + [PrestaShop segment doesn't work](#prestashop-segment-doesnt-work)
+  + [Module install fails on the 1st try](#Module-install-fails-on-the-1st-try)
   + [General refactoring from 3.5.5. to 4.0.X](#general-refactoring-from-355-to-40x)
 
 
@@ -100,6 +101,16 @@ Segment also tracks who installed the module and who updated - basically the sta
 
 When this error appears, please raise an issue regarding this case inthe "issues" tab for our support team to investigate it, as this error could be a custom error for the shop.
 
+***
+
+#### Module install fails on the 1st try
+
+If when installing the module and error comes up that says:
+
+"Error message:
+The module upload requires an extra refresh. Please upload the Mollie module ZIP file once again. If you still get this error message after attempting another upload, please contact Mollie support with this screenshot and they will guide through the next steps: info@mollie.com"
+
+Please try to re-install it 1 more time, this is done to prevent any missing database tables that needs to be created in case some of them are not created.
 
 
 
