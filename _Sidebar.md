@@ -1,6 +1,6 @@
-## Mollie Plugin
+# Mollie Plugin
 
-[HOME](https://github.com/mollie/PrestaShop/wiki)
+### [HOME](https://github.com/mollie/PrestaShop/wiki)
 
 ## Installation
 - [Installation](Installation)
