@@ -2,7 +2,6 @@
   <img src="https://info.mollie.com/hubfs/github/prestashop/logo.png" width="128" height="128"/>
 </p>
 
-# Mollie Plugin
 
 ### [HOME](https://github.com/mollie/PrestaShop/wiki)
 
