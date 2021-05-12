@@ -2,11 +2,7 @@ If you're struggling with one or another issue with Mollie module on your shop, 
 
 ***
 
-You can also contact us via email - info@mollie.com
-
-***
-
-Be prepared that most likely to resolve your issue, if we will not be able to replicate it from our end, we will need to receive your shop BO/FTP credentials for further investigation, NEVER send them as a reply in a Github thread, as they might be exposed to other users, therefore always send them as a new email to - support@invertus.eu mentioning the issue number you are sending the credentials for.
+Be prepared that most likely to resolve your issue, if we will not be able to replicate it from our end, we will need to receive your shop BO/FTP credentials for further investigation, NEVER send them as a reply in a Github thread, as they might be exposed to other users, therefore always send them as a new email to - info@mollie.com mentioning the issue number you are sending the credentials for.
 
 ***
 
