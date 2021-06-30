@@ -11,6 +11,8 @@ Please configure these settings to make sure the communication from and to Molli
 | Log Level | INFO | Mollie will create a custom log file for your events and errors. Here you can set the minimum severity that should be logged. We recommend ERROR, or even INFO. Set it as low as possible to get more insights. However, the lower it is, the more disk space is being used.|
 
 
+
+
 ### Payment Method Name in Multiple Languages
 
 
