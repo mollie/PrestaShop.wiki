@@ -23,3 +23,13 @@ if multilingual shop:
 2. Select installed modules
 3. Select Mollie
 4. Select FR
+
+
+![locale2](photos/translation1.png)
+
+
+5. Scroll through translations for "Pay Later", enter custom translation
+
+
+
+![locale2](photos/translation2.png)
