@@ -21,7 +21,7 @@ The payment method name can be edited by the merchant within the Mollie module. 
 If you are a merchant, with a webshop in only one language, then you can edit the payment method name directly in the module configuration page.
 
 
-![locale2](photos/translation1.png)
+
 
 
 If you are a merchant, with a webshop in multiple languages, and want to display the translated payment method name per language, then you can update the translations within your database.
@@ -32,6 +32,8 @@ Instructions:
 3. select Mollie
 4. select desired language
 
+
+![locale2](photos/translation1.png)
 
 
 5. Scroll through translations, find the tab "languageservice" and expand it for "Pay Later", enter custom translation
