@@ -16,18 +16,22 @@ Please configure these settings to make sure the communication from and to Molli
 ### Payment Method Name in Multiple Languages
 
 
-If only FR shop -> change payment method name of Slice It to Payer en 3 fois sans frain in main Mollie module configuration page
+The payment method name can be edited by the merchant within the Mollie module. This will then be shown on the checkout screen to customers.
 
-if multilingual shop:
-
-
-1. International > Translations
-2. Select installed modules
-3. Select Mollie
-4. Select FR
+If you are a merchant, with a webshop in only one language, then you can edit the payment method name directly in the module configuration page.
 
 
 ![locale2](photos/translation1.png)
+
+
+If you are a merchant, with a webshop in multiple languages, and want to display the translated payment method name per language, then you can update the translations within your database.
+
+Instructions:
+1. International > translations
+2. select installed modules
+3. select Mollie
+4. select desired language
+
 
 
 5. Scroll through translations for "Pay Later", enter custom translation
@@ -35,3 +39,4 @@ if multilingual shop:
 
 
 ![locale2](photos/translation2.png)
+![locale2](photos/translation3.png)
