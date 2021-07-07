@@ -34,7 +34,7 @@ Instructions:
 
 
 
-5. Scroll through translations for "Pay Later", enter custom translation
+5. Scroll through translations, find the tab "languageservice" and expand it for "Pay Later", enter custom translation
 
 
 
