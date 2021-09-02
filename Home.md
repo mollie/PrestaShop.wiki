@@ -12,13 +12,13 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [Mails](Mails)
 
 ## PAYMENT METHODS
-- [Credit Card](https://github.com/mollie/PrestaShop/wiki/Credit-Card)
+- [Credit Card](Credit-Card)
 - [Klarna](Klarna)
 - [Apple Pay](ApplePay)
 - [Vouchers](Vouchers)
 
 ## Other available payment methods in the checkout:
-- [Bank Transfer](https://github.com/mollie/PrestaShop/wiki/Bank-Transfer)
+- [Bank Transfer](Bank-Transfer)
 - [EPS](EPS)
 - [KBC/CBC](KBC-CBC)
 - [Giropay](Giropay)
@@ -34,5 +34,5 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 
 ## HELP
 - [Troubleshooting](Troubleshooting)
-- [Known issues](https://github.com/mollie/PrestaShop/wiki/Known-Issues)
+- [Known issues](Known-Issues)
 - [Support](Support)
