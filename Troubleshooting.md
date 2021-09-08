@@ -2,6 +2,7 @@
 
 Here you can find a list of different problems along with possible solutions. Let us know if anything is missing!
 
+  + [Order created after the payment](#order-created-after-the-payment)
   + [Order cannot be marked as "shipped"](#order-cannot-be-marked-as-shipped)
   + [Order is refunded but stays "paid"](#order-is-refunded-but-stays-paid)
   + [Payment method does not appear in front office](#payment-method-does-not-appear-in-front-office)
@@ -10,7 +11,8 @@ Here you can find a list of different problems along with possible solutions. Le
   + [Payment/order confirmation emails needs the subject needs to be translated to a different language](#paymentorder-confirmation-emails-needs-the-subject-needs-to-be-translated-to-a-different-language)
 ***
 
-
+#### Order created after the payment
+##### Order is created only when successful payment is done
 
 
 #### Order cannot be marked as "shipped"
