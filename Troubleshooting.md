@@ -21,13 +21,11 @@ List of changes:
 
 
 
-1.
-Payment step
+1.  Payment step
 Order is no longer created, only mollie payment is created with custom generated id. In this step We also add payment fee to Mollie payment.
 
 
-2.
-Payment not successful
+2.  Payment not successful
 Order is not created, payment request with temporary ID is visible in Mollie system but is not visible in PS
 
 
