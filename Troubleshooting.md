@@ -17,38 +17,36 @@ Here you can find a list of different problems along with possible solutions. Le
 Based on the feedback from the merchants and from the community it was identified that current order creation doesn’t meet the market needs (order before payment). Current logic was created after the module refactoring based on the situation we had more than a year ago which brought more stability to the module. 
 
 
-List of changes
-No.
-Change in
-Change description
+List of changes:
 
 
-1
+
+1.
 Payment step
 Order is no longer created, only mollie payment is created with custom generated id. In this step We also add payment fee to Mollie payment.
 
 
-2
+2.
 Payment not successful
 Order is not created, payment request with temporary ID is visible in Mollie system but is not visible in PS
 
 
-3
+3.
 Additional check just before order creation
 There is a possibility that customers can still change carts when the Mollie payment page is already open because order is still not created so we need to check if it was not changed after the payment is captured, but before order creation. We don’t think this will happen often but to be safe we had to add this double check.
 
 
-4
+4.
 Error message if order value differs
 If an error occurs, the user is brought back to the payment step and an error message pops-up.
 
 
-5
+5.
 Order creation
 Order is created with "Awaiting Mollie payment" status, old temporary ID is replaced with order reference in Prestashop and Mollie dashboard. This action is now done after payment is captured and cart amount is compared with payment amount.
 
 
-6
+6.
 Order emails
 Order confirmation and payment successful emails are sent at the same time
 
