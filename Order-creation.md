@@ -12,5 +12,5 @@ All PrestaShop orders are now created only after successful payment. This change
 | 4 | Order emails  | Order confirmation and payment successful emails are sent at the same time.   |
 | 5 | Stock Reservation  | Product quantity is not reserved/deducted from inventory until the payment is successful. |
 
-
+![locale2](photos/order.png)
 
