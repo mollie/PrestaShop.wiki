@@ -11,6 +11,11 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [Webhooks](Webhooks)
 - [Mails](Mails)
 
+
+## Order creation
+- [Order creation](Order-creation)
+
+
 ## PAYMENT METHODS
 - [Credit Card](Credit-Card)
 - [Klarna](Klarna)
