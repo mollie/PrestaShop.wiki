@@ -43,4 +43,4 @@
 ## HELP
 - [Troubleshooting](Troubleshooting)
 - [Known issues](https://github.com/mollie/PrestaShop/wiki/Known-Issues)
-- [Future fixes/Wishlist](Future-fixes)
+- [Upcoming fixes-Wishlist](Upcoming-fixes-Wishlist)
