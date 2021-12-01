@@ -7,4 +7,4 @@ Here are the issues that are active as features/wishlist:
  - [Increased loading time on checkout page due to Mollie assets](https://github.com/mollie/PrestaShop/issues/408) #408
  - [Exception on hook paymentOptions for module. Curl error: Resolving timed out after 2000 milliseconds](https://github.com/mollie/PrestaShop/issues/405) #405
  - [Enable/disable payment methods per product category and/or min/max cart price](https://github.com/mollie/PrestaShop/issues/391) #391
- - [Feature request: Refund € amount instead of product units](https://github.com/mollie/PrestaShop/issues/476)
+ - [Feature request: Refund € amount instead of product units](https://github.com/mollie/PrestaShop/issues/476) #476
