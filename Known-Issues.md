@@ -4,8 +4,6 @@
   + [Locale is invalid](#Locale-is-invalid)
   + [PrestaShop segment doesn't work](#prestashop-segment-doesnt-work)
   + [Module install fails on the 1st try](#Module-install-fails-on-the-1st-try)
-  + [General refactoring from 3.5.5. to 4.0.X](#general-refactoring-from-355-to-40x)
-
 
 
 ***
@@ -76,56 +74,5 @@ If when installing the module and error comes up that says:
 The module upload requires an extra refresh. Please upload the Mollie module ZIP file once again. If you still get this error message after attempting another upload, please contact Mollie support with this screenshot and they will guide through the next steps: info@mollie.com"
 
 Please try to re-upload it 1 more time, this is done because PHP 5.6 sees old files, new ones aren't being read, therefore a re-upload is needed to re-write some of the core files.
-
-
-
-
-
-***
-
-#### General refactoring from 3.5.5. to 4.0.X
-
-What was done when mollie module was refactored from 3.5.5 to 4.0.x:
-
-1. Fixed double order status bug 
-
-
-2. Fixed Payment Accepted email bug
-
-
-3. Fixed PHP bug where sometimes the total price is incorrect
-
-
-4. New UI - Created new payment methods form in General settings
-
-
-5. New Order payment Fee
-
-
-6. Added payment Fee to PDF Invoice if param is added
-
-
-7. Now fully compatible only from PrestaShop 1.6.1.x PHP 5.6
-
-
-8. Refactored shipment settings from React to jQuery and PHP
-
-
-9. Removed override validation
-
-
-10. Fixed order status bug when order status is not changed to a specific status that is selected in Back-office
-
-
-11. Fixed email receiving bugs
-
-
-12. Prestashop 1.6 error fixes and small changes
-
-
-13. Fixed bugs in One Page checkout and other Prestashop 1.6 bugs
-
-
-14. Now Order is created before payment
 
 
