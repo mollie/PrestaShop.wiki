@@ -1,25 +1,11 @@
 ### **Known issues**
 
-  + [PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”](#prestashop-16---not-able-to-send-order-confirmation-email-when-order-is-paid)
   + [One page checkout modules not working with Apple Pay](#One-page-checkout-modules-not-working-with-Apple-Pay)
   + [Locale is invalid](#Locale-is-invalid)
   + [PrestaShop segment doesn't work](#prestashop-segment-doesnt-work)
   + [Module install fails on the 1st try](#Module-install-fails-on-the-1st-try)
   + [General refactoring from 3.5.5. to 4.0.X](#general-refactoring-from-355-to-40x)
 
-
-
-***
-
-#### PrestaShop 1.6 - Not able to send order confirmation email when “Order is Paid”
-
-This setting is available in the Mollie module for 1.7 under Advanced Settings. It is not available in 1.6 due to restrictions in 1.6. 
-
-The current workaround: 
-
-
-to disable order_conf email for PS 1.6 you need to change PS core. classes/PaymentModule.php. you should comment out line 271:
-Mail::Send(intval($order->id_lang), 'order_conf', 'Order confirmation', $data, $customer->email, $customer->firstname.' '.$customer->lastname, NULL, NULL, $fileAttachment)
 
 
 ***
@@ -35,12 +21,12 @@ instanceOf check in hookActionFrontControllerSetMedia function at mollie.php cla
 Depending on the checkout module that you are using this should allow you to enable one page checkout to work with apple pay.
 
 
-
 ***
 
 
 #### Locale is invalid
 
+This issue is fixed in [5.0.0](https://github.com/mollie/PrestaShop1.7/releases/tag/v5.0.0) release.
 If you are receiving the error that the locale is invalid when trying to make a payment with Mollie, make sure in the back office, that in the back office the restrictions are updated, for example if your shop is running Netherlands (Dutch) language make sure to go to International -> Localization -> Languages in there you will see the tab “Language code”.
 
 
@@ -78,7 +64,7 @@ We give an eshop domain for the segment tracker that looks like: $this->context-
 Segment also tracks who installed the module and who updated - basically the statistics of Mollie usage.
 
 
-When this error appears, please raise an issue regarding this case inthe "issues" tab for our support team to investigate it, as this error could be a custom error for the shop.
+When this error appears, please raise an issue regarding this case in the "issues" tab for our support team to investigate it, as this error could be a custom error for the shop.
 
 ***
 
