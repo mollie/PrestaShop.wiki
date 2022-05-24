@@ -34,6 +34,9 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [PayPal](PayPal)
 - [Carter Bancaires](Carter-Bancaires)
 
+## TESTING
+- [Run test payments](Run-test-payments)
+
 ## REFUNDS
 - [Full Refunds](Full-Refunds)
 - [Partial Refunds](PartialRefunds)
