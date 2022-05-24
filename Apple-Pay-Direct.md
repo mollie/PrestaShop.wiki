@@ -1,5 +1,3 @@
-## Apple Pay Direct
-
 Apple Pay Direct enables your customers to skip the checkout flow and purchase items directly from
 your shop's product pages or the cart.
 
