@@ -20,6 +20,7 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [Credit Card](Credit-Card)
 - [Klarna](Klarna)
 - [Apple Pay](ApplePay)
+- [Apple Pay Direct](Apple-Pay-Direct)
 - [Vouchers](Vouchers)
 
 ## Other available payment methods in the checkout:
