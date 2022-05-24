@@ -23,6 +23,7 @@
 - [Credit Card](https://github.com/mollie/PrestaShop/wiki/Credit-Card)
 - [Klarna](Klarna)
 - [Apple Pay](ApplePay)
+- [Apple Pay Direct](Apple-Pay-Direct)
 - [Vouchers](Vouchers)
 
 ## Other available payment methods in the checkout:
