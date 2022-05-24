@@ -50,4 +50,4 @@ The Apple Pay Direct button now appears next to **Add to cart** on your product 
 <img width="300px" alt="1628b75b787e36" src="https://user-images.githubusercontent.com/98745402/169965781-efeeb0ba-5980-4580-9d30-3e56745aa59e.png">
 
 
-To test whether it works, run a test payment in live mode.
+To test whether it works, [run a test payment](Run-test-payments#apple-pay-direct) in live mode.
