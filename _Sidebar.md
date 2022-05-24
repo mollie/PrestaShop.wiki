@@ -37,6 +37,9 @@
 - [PayPal](PayPal)
 - [Carter Bancaires](Carter-Bancaires)
 
+## TESTING
+- [Run test payments](Run-test-payments)
+
 ## REFUNDS
 - [Full Refunds](Full-Refunds)
 - [Partial Refunds](PartialRefunds)
