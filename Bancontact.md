@@ -60,4 +60,4 @@ code** to follow the standard Bancontact payment flow.
 
 ### Read more
 
-  - [Test the Bancontact QR code]()
+  - [Test the Bancontact QR code](Run-test-payments#test-the-bancontact-qr-code)
