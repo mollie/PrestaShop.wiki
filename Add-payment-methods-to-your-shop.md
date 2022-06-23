@@ -1,5 +1,3 @@
-# Add payment methods to your shop
-
 With Mollie Payments for PrestaShop, you can offer [a wide range of
 payment methods](available-payment-methods) in your shop. After connecting the module to your Mollie
 account, it retrieves and lists the payment methods active in your
