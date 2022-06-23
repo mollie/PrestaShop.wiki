@@ -2,8 +2,8 @@ The Mollie module enables you to purchase items from your shop in test
 mode. This means you can check whether your payment methods work
 properly for every possible payment status.
 
-> Apple Pay Direct only works in live mode. This means you must test it
-using a real transaction. See [Apple Pay Direct](#apple-pay-direct).
+> Apple Pay Direct and Bancontact only work in live mode. This means you must test them
+using a real transaction. See [Test Apple Pay Direct](#test-apple-pay-direct) and [Test the Bancontact QR code](test-the-bancontact-qr-code).
 
 ## Test a payment method
 
