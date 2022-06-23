@@ -7,7 +7,7 @@ using a real transaction. See [Apple Pay Direct](#apple-pay-direct).
 
 ## Test a payment method
 
-1. Log in to your PrestaShop Dashboard and select **Mollie** in the left
+1. Log in to PrestaShop and select **Mollie** in the left
 navigation panel. This opens the **General settings** configuration tab.
 
 2. Select **Test** in the **Environment** dropdown and click **Save** at the bottom of
@@ -36,7 +36,7 @@ You can follow this procedure to test every payment method and status
 separately. For more information about payment statuses, read [Payment
 status changes](https://docs.mollie.com/payments/status-changes).
 
-## Apple Pay Direct
+## Test Apple Pay Direct
 
 After adding Apple Pay Direct to your shop, you can check whether it
 works using a real transaction.
@@ -46,9 +46,9 @@ works using a real transaction.
   - Make sure you're using the Safari browser on a device that supports Apple Pay.
   - Set up your Apple Wallet.
 
-### Test Apple Pay Direct
+### Check whether Apple Pay Direct works
 
-1. Log in to your PrestaShop Dashboard and select **Mollie** in the left
+1. Log in to PrestaShop and select **Mollie** in the left
 navigation panel. This opens the **General settings** configuration tab.
 
 2. Select **Live** in the **Environment** dropdown and click **Save** at the bottom of
@@ -63,3 +63,35 @@ the page.
    <img width="300" alt="1628b75b787e36" src="https://user-images.githubusercontent.com/98745402/169967616-cab28135-17c9-4d03-a1ea-9afe64e4d754.png">
 
 6. Follow the prompts from your device to complete the payment.
+
+## Test the Bancontact QR code
+
+After enabling the Bancontact QR code in your shop, you can check
+whether it works using a real transaction.
+
+### Before you start
+
+  - Make sure you have the Bancontact application on your device with an
+    active account.
+
+### Check whether the Bancontact QR code works
+
+1. Log in to PrestaShop and select Mollie in the left
+navigation panel. This opens the **General settings** configuration tab.
+
+2. Select **Live** in the **Environment** dropdown and click **Save** at the bottom of
+the page.
+
+3. Click <img src="https://user-images.githubusercontent.com/98745402/169966846-67409220-2f34-47be-8616-9292d9824e18.png" height="18px" /> **View
+my shop** in the top navigation bar.
+
+4. Select an item from your shop to run a test payment and click **Add to cart** > **Proceed to checkout**.
+
+5. Complete the **Personal information** and **Addresses forms** and select a
+shipping method.
+
+6. Select **Bancontact**. This opens a window that contains a QR code.
+
+7. Scan the QR code using the Bancontact app on your device.
+
+Follow the prompts from your Bancontact app to complete the payment.
