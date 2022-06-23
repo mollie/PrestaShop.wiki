@@ -13,7 +13,7 @@ When you add it to your shop, an Apple Pay button appears next to **Add to cart*
 
 ### Enable Apple Pay Direct
 
-1. Log in to your PrestaShop Dashboard and select **Mollie** in the left
+1. Log in to PrestaShop and select **Mollie** in the left
 navigation panel.
   This opens the **General settings** configuration tab.
 
