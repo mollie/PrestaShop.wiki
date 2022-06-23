@@ -19,14 +19,17 @@
 - [Order creation](Order-creation)
 
 
-## PAYMENT METHODS
+## Payment methods
+- [Available payment methods](Available-payment-methods)
+- [Add payment methods to your shop](Add-payment-methods-to-your-shop)
+- [Run test payments](Run-test-payments)
+
+## Payment method settings
 - [Credit Card](https://github.com/mollie/PrestaShop/wiki/Credit-Card)
 - [Klarna](Klarna)
 - [Apple Pay](Apple-Pay)
 - [Apple Pay Direct](Apple-Pay-Direct)
 - [Vouchers](Vouchers)
-
-## Other available payment methods in the checkout:
 - [Bank Transfer](https://github.com/mollie/PrestaShop/wiki/Bank-Transfer)
 - [EPS](EPS)
 - [KBC/CBC](KBC-CBC)
@@ -35,16 +38,12 @@
 - [iDEAL](IDEAL)
 - [SOFORT Banking](SOFORT-Banking)
 - [PayPal](PayPal)
-- [Carter Bancaires](Carter-Bancaires)
 
-## TESTING
-- [Run test payments](Run-test-payments)
-
-## REFUNDS
+## Refunds
 - [Full Refunds](Full-Refunds)
 - [Partial Refunds](PartialRefunds)
 
-## HELP
+## Support
 - [Troubleshooting](Troubleshooting)
 - [Known issues](https://github.com/mollie/PrestaShop/wiki/Known-Issues)
 - [Upcoming fixes-Wishlist](Upcoming-fixes-Wishlist)
