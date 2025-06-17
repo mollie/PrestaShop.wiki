@@ -1,4 +1,4 @@
-## AJAX Controllers Guide
+## AJAX Front controller creation guidelines
 
 Always extend `AbstractMollieController` instead of `ModuleFrontController` for AJAX controllers:
 
